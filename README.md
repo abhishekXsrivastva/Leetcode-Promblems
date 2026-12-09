@@ -223,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview.
 | [1110-delete-nodes-and-return-forest](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1110-delete-nodes-and-return-forest) |
 | [1207-unique-number-of-occurrences](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1207-unique-number-of-occurrences) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1601-maximum-number-of-achievable-transfer-requests](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
 | [1631-path-with-minimum-effort](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1631-path-with-minimum-effort) |
 | [2305-fair-distribution-of-cookies](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2305-fair-distribution-of-cookies) |
 | [3659-partition-array-into-k-distinct-groups](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/3659-partition-array-into-k-distinct-groups) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview.
 | [0491-non-decreasing-subsequences](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0491-non-decreasing-subsequences) |
 | [0980-unique-paths-iii](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0980-unique-paths-iii) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0988-smallest-string-starting-from-leaf) |
+| [1601-maximum-number-of-achievable-transfer-requests](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
 | [2305-fair-distribution-of-cookies](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2305-fair-distribution-of-cookies) |
 ## Math
 |  |
@@ -395,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview.
 | [0268-missing-number](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0268-missing-number) |
 | [0491-non-decreasing-subsequences](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0491-non-decreasing-subsequences) |
 | [0980-unique-paths-iii](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0980-unique-paths-iii) |
+| [1601-maximum-number-of-achievable-transfer-requests](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
 | [2305-fair-distribution-of-cookies](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2305-fair-distribution-of-cookies) |
 ## Prefix Sum
 |  |
@@ -566,4 +569,8 @@ A collection of LeetCode questions to ace the coding interview.
 |  |
 | ------- |
 | [2305-fair-distribution-of-cookies](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2305-fair-distribution-of-cookies) |
+## Enumeration
+|  |
+| ------- |
+| [1601-maximum-number-of-achievable-transfer-requests](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
 <!---LeetCode Topics End-->
