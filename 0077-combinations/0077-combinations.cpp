@@ -17,6 +17,7 @@ public:
         combineHelper(i + 1, k, n, temp);
     }
     vector<vector<int>> combine(int n, int k) {
+        res.clear();
         vector<int> temp;
 
         combineHelper(1, k, n, temp);
