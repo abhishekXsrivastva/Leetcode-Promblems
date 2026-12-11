@@ -2,6 +2,33 @@ class Solution {
 public:
     int n;
     vector<vector<int>> res;
+
+    void permuteHelper(int idx, vector<int>& nums){
+        if(idx == n){
+            res.push_back(nums);
+            return;
+        }
+
+        for(int i = idx; i < n; i++){
+            swap(nums[i], nums[idx]);
+            permuteHelper(idx+1, nums);
+            swap(nums[i], nums[idx]);
+        }
+    }
+    vector<vector<int>> permute(vector<int>& nums) {
+        res.clear();
+        n = nums.size();
+
+        permuteHelper(0, nums);
+        return res;  
+    }
+};
+
+
+/*
+
+ int n;
+    vector<vector<int>> res;
     unordered_set<int> st;
     void permuteHelper(vector<int>& temp, vector<int>& nums) {
         if (temp.size() == n) {
@@ -26,5 +53,5 @@ public:
 
         permuteHelper(temp, nums);
         return res;
-    }
-};
+
+ */
