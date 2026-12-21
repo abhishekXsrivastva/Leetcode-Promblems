@@ -229,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview.
 | [1601-maximum-number-of-achievable-transfer-requests](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
 | [1631-path-with-minimum-effort](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1631-path-with-minimum-effort) |
 | [2305-fair-distribution-of-cookies](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2305-fair-distribution-of-cookies) |
+| [3149-find-the-minimum-cost-array-permutation](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/3149-find-the-minimum-cost-array-permutation) |
 | [3659-partition-array-into-k-distinct-groups](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/3659-partition-array-into-k-distinct-groups) |
 ## String
 |  |
@@ -406,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview.
 | [0980-unique-paths-iii](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0980-unique-paths-iii) |
 | [1601-maximum-number-of-achievable-transfer-requests](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
 | [2305-fair-distribution-of-cookies](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2305-fair-distribution-of-cookies) |
+| [3149-find-the-minimum-cost-array-permutation](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/3149-find-the-minimum-cost-array-permutation) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -447,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview.
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2305-fair-distribution-of-cookies](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2305-fair-distribution-of-cookies) |
+| [3149-find-the-minimum-cost-array-permutation](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/3149-find-the-minimum-cost-array-permutation) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -577,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview.
 |  |
 | ------- |
 | [2305-fair-distribution-of-cookies](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2305-fair-distribution-of-cookies) |
+| [3149-find-the-minimum-cost-array-permutation](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/3149-find-the-minimum-cost-array-permutation) |
 ## Enumeration
 |  |
 | ------- |
