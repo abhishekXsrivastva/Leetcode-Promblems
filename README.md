@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview.
 | [1207-unique-number-of-occurrences](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1207-unique-number-of-occurrences) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [2597-the-number-of-beautiful-subsets](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2641-cousins-in-binary-tree-ii](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2641-cousins-in-binary-tree-ii) |
 | [3659-partition-array-into-k-distinct-groups](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/3659-partition-array-into-k-distinct-groups) |
 ## Array
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview.
 | [1601-maximum-number-of-achievable-transfer-requests](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
 | [1631-path-with-minimum-effort](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1631-path-with-minimum-effort) |
 | [2305-fair-distribution-of-cookies](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2305-fair-distribution-of-cookies) |
+| [2597-the-number-of-beautiful-subsets](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2597-the-number-of-beautiful-subsets) |
 | [3149-find-the-minimum-cost-array-permutation](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/3149-find-the-minimum-cost-array-permutation) |
 | [3659-partition-array-into-k-distinct-groups](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/3659-partition-array-into-k-distinct-groups) |
 ## String
@@ -266,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview.
 | [1219-path-with-maximum-gold](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1219-path-with-maximum-gold) |
 | [1601-maximum-number-of-achievable-transfer-requests](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
 | [2305-fair-distribution-of-cookies](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2305-fair-distribution-of-cookies) |
+| [2597-the-number-of-beautiful-subsets](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2597-the-number-of-beautiful-subsets) |
 ## Math
 |  |
 | ------- |
@@ -278,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview.
 | [0507-perfect-number](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0507-perfect-number) |
 | [0973-k-closest-points-to-origin](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0973-k-closest-points-to-origin) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [2597-the-number-of-beautiful-subsets](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2652-sum-multiples](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2652-sum-multiples) |
 ## Two Pointers
 |  |
@@ -376,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview.
 | [0658-find-k-closest-elements](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0658-find-k-closest-elements) |
 | [0721-accounts-merge](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0721-accounts-merge) |
 | [0973-k-closest-points-to-origin](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0973-k-closest-points-to-origin) |
+| [2597-the-number-of-beautiful-subsets](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2597-the-number-of-beautiful-subsets) |
 ## Matrix
 |  |
 | ------- |
@@ -452,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview.
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2305-fair-distribution-of-cookies](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2305-fair-distribution-of-cookies) |
+| [2597-the-number-of-beautiful-subsets](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2597-the-number-of-beautiful-subsets) |
 | [3149-find-the-minimum-cost-array-permutation](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/3149-find-the-minimum-cost-array-permutation) |
 ## Heap (Priority Queue)
 |  |
@@ -588,4 +594,8 @@ A collection of LeetCode questions to ace the coding interview.
 |  |
 | ------- |
 | [1601-maximum-number-of-achievable-transfer-requests](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
+## Combinatorics
+|  |
+| ------- |
+| [2597-the-number-of-beautiful-subsets](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/2597-the-number-of-beautiful-subsets) |
 <!---LeetCode Topics End-->
