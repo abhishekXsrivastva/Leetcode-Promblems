@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview.
 | [0207-course-schedule](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0210-course-schedule-ii) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0301-remove-invalid-parentheses](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0301-remove-invalid-parentheses) |
 | [0463-island-perimeter](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0547-number-of-provinces) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview.
 | [0131-palindrome-partitioning](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0131-palindrome-partitioning) |
 | [0242-valid-anagram](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0242-valid-anagram) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0301-remove-invalid-parentheses](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0301-remove-invalid-parentheses) |
 | [0387-first-unique-character-in-a-string](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0387-first-unique-character-in-a-string) |
 | [0721-accounts-merge](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0721-accounts-merge) |
 | [0929-unique-email-addresses](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0929-unique-email-addresses) |
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview.
 | [0079-word-search](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0131-palindrome-partitioning) |
+| [0301-remove-invalid-parentheses](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0301-remove-invalid-parentheses) |
 | [0491-non-decreasing-subsequences](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0491-non-decreasing-subsequences) |
 | [0980-unique-paths-iii](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0980-unique-paths-iii) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/abhishekXsrivastva/Leetcode-Promblems/tree/master/0988-smallest-string-starting-from-leaf) |
